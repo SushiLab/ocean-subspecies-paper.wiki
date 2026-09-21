@@ -13,7 +13,7 @@ This stage comprises two parts:
 
 Horizontal coverage is assessed against each species' **genome-derived** core genome: the set of gene catalog representatives found in ≥75% of that species' recovered MAGs, using a precomputed pangenome assignment built from all of a species' MAGs.
 
-**Script:** [[compute-horizontal-coverage.py](https://claude.ai/chat/INSERT_LINK)](INSERT_LINK)
+**Script:** [compute-horizontal-coverage.py](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/compute-horizontal-coverage.py)
 
 For each species, this script produces a table indicating the fraction of that species' core genes detected in each of its samples. The species' core gene catalog representatives are extracted from the precomputed pangenome table described above, and detection is checked against a precomputed, per-sample gene detection dataset. Because this detection dataset spans the full gene catalog across every sample (on the order of billions of rows), it is never loaded into memory in full: it is scanned lazily and filtered to only the core gene IDs of interest before being read, using Parquet's per-file statistics to skip chunks that cannot contain a match. The resulting table is consumed directly by `filter_species_samples.py` (below).
 

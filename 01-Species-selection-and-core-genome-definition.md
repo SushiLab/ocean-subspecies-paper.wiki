@@ -1,4 +1,4 @@
-In this wiki, we outline how the set of species analysed throughout this project is selected, and how each species' genome-derived core genome and pangenome (core/shell/cloud) categories are defined. This is a foundational step: species selection here determines which species have a representative genome and gene catalog built at all, and is therefore a prerequisite for the [[subspecies identification framework](https://claude.ai/chat/INSERT_LINK)](INSERT_LINK) and everything downstream of it.
+In this wiki, we outline how the set of species analysed throughout this project is selected, and how each species' genome-derived core genome and pangenome (core/shell/cloud) categories are defined. This is a foundational step: species selection here determines which species have a representative genome and gene catalog built at all, and is therefore a prerequisite for the [subspecies identification framework](https://github.com/SushiLab/ocean-subspecies-paper/wiki/02-Subspecies-identification-framework/_edit) and everything downstream of it.
 
 **Script:** [compute-pangenome-tables.R](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/compute-pangenome-tables.R)
 
@@ -8,7 +8,7 @@ Starting from a genome summary spanning all recovered genomes, species are retai
 
 # Genome-derived pangenome classification
 
-For each species, gene catalog representatives are classified into **core**, **shell**, or **cloud** pangenome categories based on how frequently they are found across that species' genomes - the same genome-based core genome definition referenced in the [[coverage calculation wiki](https://claude.ai/chat/INSERT_LINK)](INSERT_LINK), and distinct from the later sample-prevalence-based core genome used in the mechanisms-of-diversification analysis.
+For each species, gene catalog representatives are classified into **core**, **shell**, or **cloud** pangenome categories based on how frequently they are found across that species' genomes - the same genome-based core genome definition referenced in the [filter species based on coverage](https://github.com/SushiLab/ocean-subspecies-paper/wiki/03-Filtering-species-based-on-coverage), and distinct from the later sample-prevalence-based core genome used in the mechanisms-of-diversification analysis.
 
 ## Accounting for genome incompleteness
 

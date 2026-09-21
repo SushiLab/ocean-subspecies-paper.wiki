@@ -9,6 +9,16 @@ This stage comprises two parts:
 
 # Coverage calculation
 
+## Preparing the detection dataset
+
+To filter samples and species based on their horizontal coverage we first need to know, for every species' core gene, whether it was detected in each sample - but the raw gene catalog quantification profiles are wide tables (one column per sample, one row per gene, spanning the *entire* gene catalog) that are impractical to query directly at this scale. A separate conversion step reshapes these into a sparse, queryable detection dataset first.
+
+**Script:** [compute-gene-catalog-detection.py](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/compute-gene-catalog-detection.py)
+
+Each raw profile file is processed through a fully lazy scan -> rename -> unpivot -> filter -> write pipeline: the wide table is unpivoted to long (`Gene_catalog_rep`, `Sample`, `Abundance`), and only detected pairs (`Abundance > 0`) are retained. Because this uses a streaming engine throughout, the full wide or unpivoted table is never materialised in memory at any point, even though the underlying dataset spans billions of gene x sample combinations.
+
+**Output:** `GENE-CATALOG-FULL-DETECTION.parquet`, a directory of one Parquet part-file per input profile file, read back as a single logical dataset by `compute-horizontal-coverage.py` via `pl.scan_parquet(.../*.parquet")`.
+
 ## Horizontal coverage
 
 Horizontal coverage is assessed against each species' **genome-derived** core genome: the set of gene catalog representatives found in ≥75% of that species' recovered MAGs, using a precomputed pangenome assignment built from all of a species' MAGs.

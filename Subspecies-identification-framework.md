@@ -1,4 +1,4 @@
-In this wiki, we outline the framework used to identify subspecies (fine-scale, within-species population structure) from metagenomic single-nucleotide variant (SNV) data.
+In this wiki, we outline the framework used to identify subspecies from metagenomic single-nucleotide variant (SNV) data.
 
 The framework takes metagenomic reads and a set of representative genomes as input, and proceeds through two main stages:
 

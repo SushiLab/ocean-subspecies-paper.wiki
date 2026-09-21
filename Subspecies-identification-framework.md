@@ -31,7 +31,7 @@ Key parameters explained:
 - `-c 0.8`: minimum 80% coverage of the read
 - `-a 45`: minimum alignment length of 45 bp
 
-**Script (Snakemake rules):** [popgen-rules-combinedref.smk](INSERT_LINK)
+**Script (Snakemake rules):** [popgen-rules-combinedref.smk](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/pipeline/popgen-rules-combinedref.smk)
 
 ## Anvi'o profiling
 
@@ -87,7 +87,7 @@ anvi-get-pn-ps-ratio \
 
 Subspecies are delineated from the per-species NT variability profile using a two-step, non-linear approach: samples are first embedded with UMAP, then clustered with HDBSCAN. Both steps explore their respective hyperparameter spaces automatically rather than relying on a single fixed configuration, since the appropriate settings depend on how many samples and how much SNV signal is available for a given species.
 
-**Script:** [cluster_populations_from_nt.py](INSERT_LINK)
+**Script:** [cluster_populations_from_nt.py](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/pipeline/cluster_populations_from_nt.py)
 
 **Code:**
 ```
@@ -133,7 +133,7 @@ Samples excluded from delineation (non-phaseable) are subsequently projected int
 
 As a complementary distance metric, `neutral_from_nt.py` applies the same coverage and position filtering as above, but restricts the resulting distance calculation to two subsets of "neutral" positions: intergenic positions, and the first/last 10% of codons within a gene (`gene_fraction`). Sample-pairwise Euclidean distances are computed separately for each subset, following the same normalisation approach as the main SNV distance matrix.
 
-**Script:** [neutral_from_nt.py](INSERT_LINK)
+**Script:** [neutral_from_nt.py](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/pipeline/neutral_from_nt.py)
 
 **Code:**
 ```

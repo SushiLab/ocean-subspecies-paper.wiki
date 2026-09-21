@@ -3,7 +3,7 @@ In this wiki, we outline the framework used to identify subspecies from metageno
 The framework takes metagenomic reads and a set of representative genomes as input, and proceeds through two main stages:
 
 1. **Metagenomic profiling** - reads from every sample are competitively mapped against a combined set of representative genomes, and per-species nucleotide and codon variability profiles are generated with [Anvi'o](https://anvio.org/).
-2. **Subspecies delineation** - per-species SNV frequency profiles are embedded with UMAP and clustered with HDBSCAN to identify discrete subspecies, with sample "phaseability" determining which samples inform this delineation directly versus being classified into it afterwards.
+2. **Subspecies delineation** - per-species SNV frequency profiles are embedded with UMAP and clustered with HDBSCAN to identify discrete subspecies, with samples being assigned to clusters based on their "phaseability" (i.e. confidence in sample being assigned to group). 
 
 Both stages are implemented as a single Snakemake workflow, along with two standalone Python scripts that perform the subspecies delineation itself and an associated neutral-distance calculation. All code and scripts used to reproduce this analysis are described below.
 

@@ -4,4 +4,4 @@ The code to run this complete analysis and reproduce the findings presented in t
 
 R - jupyter notebook version: [mechanisms_of_diversification.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.ipynb)
 
-R  markdown version: [mechanisms_of_diversification.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.Rmd)
+R - markdown version: [mechanisms_of_diversification.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.Rmd)

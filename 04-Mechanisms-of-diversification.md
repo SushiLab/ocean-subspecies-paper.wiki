@@ -1,11 +1,3 @@
-On this wiki, we provide a detailed explanation and walk through of the main analysis employed to elucidate the mechanisms of diversification of subspecies.
-
-The code to run this complete analysis and reproduce the findings presented in the manuscript can be found under the scripts directory of this repository: 
-
-R - jupyter notebook version: [mechanisms_of_diversification.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.ipynb)
-
-R - markdown version: [mechanisms_of_diversification.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.Rmd)
-
 In this wiki, we describe the "mechanisms of diversification" analysis: the core downstream analysis of the manuscript, addressing how subspecies within a species differ in gene content and in nucleotide-level selective pressure, and whether these two axes of divergence are coupled to one another and to genome-wide (SNV) divergence.
 
 This analysis operates on the final, filtered species/subspecies/sample table (explained on [03 Filtering species](https://github.com/SushiLab/ocean-subspecies-paper/wiki/03-Filtering-species), together with the filtered, annotated gene catalog. It is implemented across two notebooks (provided as paired `.Rmd`/`.ipynb` files):

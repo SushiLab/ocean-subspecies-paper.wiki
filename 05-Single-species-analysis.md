@@ -12,10 +12,10 @@ Case study 2 - AAA300-D14 sp002715065 (Gammaproteobacteria), species 1600_1: [ca
 
 Both scripts follow the same structure, applied to their respective species: 
 
-a) subspecies structure in SNV distance space (UMAP)
-b) biogeographic and environmental distribution
-c) subspecies core genome size and gene-content Jaccard distances, 
-d) pN/pS variation across subspecies at the gene cluster, Pfam family, and KEGG ortholog level - including the permutation-based test for a significant subspecies-specific fold-change in pN/pS (the same test used in the [mechanisms of diversification](https://github.com/SushiLab/ocean-subspecies-paper/wiki/05-Single-species-analysis/INSERT_LINK) analysis). 
+* subspecies structure in SNV distance space (UMAP)
+* biogeographic and environmental distribution
+* subspecies core genome size and gene-content Jaccard distances, 
+* pN/pS variation across subspecies at the gene cluster, Pfam family, and KEGG ortholog level - including the permutation-based test for a significant subspecies-specific fold-change in pN/pS (the same test used in the [mechanisms of diversification](https://github.com/SushiLab/ocean-subspecies-paper/wiki/05-Single-species-analysis/INSERT_LINK) analysis). 
 
 Each script produces the individual panels and the full composite case study figure presented in the manuscript, alongside the underlying per-gene, per-Pfam, and per-KO tables.
 

@@ -15,7 +15,7 @@ Both scripts follow the same structure, applied to their respective species:
 * subspecies structure in SNV distance space (UMAP)
 * biogeographic and environmental distribution
 * subspecies core genome size and gene-content Jaccard distances, 
-* pN/pS variation across subspecies at the gene cluster, Pfam family, and KEGG ortholog level - including the permutation-based test for a significant subspecies-specific fold-change in pN/pS (the same test used in the [mechanisms of diversification](https://github.com/SushiLab/ocean-subspecies-paper/wiki/05-Single-species-analysis/INSERT_LINK) analysis). 
+* pN/pS variation across subspecies at the gene cluster, Pfam family, and KEGG ortholog level - including the permutation-based test for a significant subspecies-specific fold-change in pN/pS (the same test used in the [04 Mechanisms of diversification](https://github.com/SushiLab/ocean-subspecies-paper/wiki/04-Mechanisms-of-diversification) analysis). 
 
 Each script produces the individual panels and the full composite case study figure presented in the manuscript, alongside the underlying per-gene, per-Pfam, and per-KO tables.
 

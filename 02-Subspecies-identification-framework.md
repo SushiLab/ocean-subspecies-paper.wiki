@@ -154,3 +154,8 @@ snakemake -s popgen-snake-combinedref.py --use-conda --cores "N" --cluster "CLUS
 ```
 
 The targets requested by the driver script determine how far through the pipeline a given run proceeds - e.g. as far as gene-consensus generation for phylogenetic reconstruction (covered in a separate wiki page), or through to subspecies delineation (`*-POPULATIONS.done`) and neutral distance calculation (`*-NEUTRAL.done`) as described above.
+
+# Output
+
+
+

@@ -35,3 +35,5 @@ where `min_frequency` is the lowest non-zero `gc_frequency` observed within that
 - `PANGENOME-GC-FREQUENCY-FULL.tsv.gz` - per (Species, representative) corrected frequency and pangenome classification
 - `PANGENOMES-FULL-SUMMARY.tsv` - per-species counts of core/shell/cloud gene clusters
 - `PANGENOME-GENE-CATEGORY-FULL.tsv.gz` - per (Species, gene, representative) pangenome category, at the level of individual gene instances rather than just representatives
+
+The above files are provided on the accompanying [Zenodo repository](https://zenodo.org/records/22705862)

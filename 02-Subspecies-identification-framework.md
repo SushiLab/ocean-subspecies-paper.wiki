@@ -157,5 +157,12 @@ The targets requested by the driver script determine how far through the pipelin
 
 # Output
 
+The primary outputs that are extracted from this pipeline and used in downstream analysis, include:
 
+- `SUBSPECIES-EMBEDDINGS.tsv` - UMAP embeddings for each sample x species observation derived from the subspecies identification framework. 
+- `PHASEABILITY-MERGED-SUMMARY.tsv` - Phaseability score for each sample and species derived from the detection of dominant alleles
+- `SUBSPECIES-DIST-SUMMARY.tsv.gz` - Distance between samples within each species based on Single-Nucleotide Variant compositions
+- `SUBSPECIES-CONSENSUS-GENES.tar.gz` - One fasta file per species containing the consensus sequence (i.e. dominant variant) of each gene cluster in each metagenome sample.
+
+The above files are provided on the accompanying [Zenodo repository](https://zenodo.org/records/22705862)
 

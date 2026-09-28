@@ -2,8 +2,8 @@ In this wiki, we describe the "mechanisms of diversification" analysis: the core
 
 This analysis operates on the final, filtered species/subspecies/sample table (explained on [03 Filtering species](https://github.com/SushiLab/ocean-subspecies-paper/wiki/03-Filtering-species), together with the filtered, annotated gene catalog. It is implemented across two notebooks (provided as paired `.Rmd`/`.ipynb` files):
 
-- **Defining the subspecies core genome:** [define_core_genomes.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/define_core_genomes.Rmd) / [define_core_genomes.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/define_core_genomes.ipynb)
-- **The main analysis:** [mechanisms_of_diversification.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.Rmd) / [mechanisms_of_diversification.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/mechanisms_of_diversification.ipynb)
+- **Defining the subspecies core genome:** [define_core_genomes.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/define_core_genomes.Rmd) / [define_core_genomes.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/define_core_genomes.ipynb)
+- **The main analysis:** [mechanisms_of_diversification.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/mechanisms_of_diversification.Rmd) / [mechanisms_of_diversification.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/mechanisms_of_diversification.ipynb)
 
 # Defining the subspecies core genome
 

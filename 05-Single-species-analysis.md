@@ -6,9 +6,9 @@ To prepare the case studies presented in the manuscript, we ran the above script
 
 Once this has been done, we provide two scripts that can be run to recreate the species-specific analysis and the associated case study figures presented:
 
-Case study 1 - Arctic96AD-7 sp002082305 (SAR324), species 2269_1: [case_study_1.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/case_study_1.Rmd) / [case_study_1.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/case_study_1.ipynb)
+Case study 1 - Arctic96AD-7 sp002082305 (SAR324), species 2269_1: [case_study_1.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/case_study_1.Rmd) / [case_study_1.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/case_study_1.ipynb)
 
-Case study 2 - AAA300-D14 sp002715065 (Gammaproteobacteria), species 1600_1: [case_study_2.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/case_study_2.Rmd) / [case_study_2.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/case_study_2.ipynb)
+Case study 2 - AAA300-D14 sp002715065 (Gammaproteobacteria), species 1600_1: [case_study_2.Rmd](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/case_study_2.Rmd) / [case_study_2.ipynb](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/downstream_analysis_and_figures/case_study_2.ipynb)
 
 Both scripts follow the same structure, applied to their respective species: 
 

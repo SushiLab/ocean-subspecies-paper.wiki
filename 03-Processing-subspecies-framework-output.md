@@ -47,14 +47,16 @@ Separately, genomes reconstructed as MAGs are cross-referenced by species and sa
 
 Once coverage, phaseability, and subspecies-clustering outputs are all available, a single script applies the full chain of retention criteria and produces the final species/subspecies/sample table used in downstream analysis.
 
+Note that the tables required to run this, and included in the example command below, are provided on our [Zenodo repository](https://zenodo.org/records/22705862).
+
 **Script:** [filter_species_samples.py](https://github.com/SushiLab/ocean-subspecies-paper/blob/main/scripts/filter_species_samples.py)
 
 **Code:**
 ```
 python filter_species_samples.py \
-    --coverage "HORIZONTAL_AND_VERTICAL_COVERAGE_MERGED.tsv" \
-    --phaseability "PHASEABILITY.tsv" \
-    --subspecies_summary "POPULATIONS_SUMMARY.tsv" \
+    --coverage MERGED-COVERAGE-PER-SAMPLE-PER-SPECIES.tsv \
+    --phaseability PHASEABILITY-MERGED-SUMMARY.tsv \
+    --subspecies_summary SUBSPECIES-SUMMARY.tsv \
     -o "SPECIES-SUBSPECIES-SAMPLE.tsv"
 ```
 
